@@ -316,11 +316,11 @@ for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h
                 print(f"  ❌ Person.sameAs carries venture domains {strays} — they belong on the Organization nodes"); bad = 1
             else:
                 print(f"  ✅ Person.sameAs is identity profiles only ({len(same)})")
-            alum = node.get("alumniOf") or {}
-            if alum.get("name") == "Florida State University":
-                print("  ✅ alumniOf Florida State University present")
+            schools = [item.get("name") for item in node.get("affiliation", []) if item.get("@type") == "CollegeOrUniversity"]
+            if "Florida State University" not in schools or node.get("alumniOf"):
+                print("  ❌ FSU should be a current affiliation while the degree is in progress"); bad = 1
             else:
-                print("  ❌ alumniOf Florida State University missing from the Person"); bad = 1
+                print("  ✅ FSU current affiliation")
 sys.exit(bad)
 PY
 

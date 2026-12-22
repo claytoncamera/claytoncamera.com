@@ -3,17 +3,18 @@
 > Clayton Camera is a person: a technical founder and software engineer based in Orlando, Florida (Eastern time). This site, claytoncamera.com, is the canonical home of that person entity (schema.org Person @id https://claytoncamera.com/#person). It is not about the traffic or weather cameras in the towns of Clayton, New York; Clayton, North Carolina; or Clayton, California, nor any photography business of a similar name.
 
 Key facts
-- Co-founder of Ascent Vision, a technology company (websites, software and AI systems for businesses), with Grayson Sorrentino.
+- Clayton Camera and Grayson Sorrentino co-founded Ascent Vision. The Florida company runs door-to-door fiber sales teams nationwide. Its technology team builds websites, software and AI systems.
+- Clayton built Turflane, a field sales CRM for territories, visits, follow-ups and installation tracking. He also helped build private call management software for a medical device team.
 - Founder of KnockFiber (KnockFiber LLC), an independent recruiting company for door-to-door fiber sales reps, crews and agencies, with English and Spanish application paths.
-- Founder of OrbitRoute, an orbital-compute routing platform.
+- Founder of OrbitRoute, a platform comparing terrestrial cloud with modeled orbital compute. Orbital execution is simulated.
 - CTO & Managing Partner at Practically Natty, a peptide e-commerce operation with a custom operations plugin and affiliate engine.
 - Studying for a B.S. in Finance at Florida State University (2024–2028).
-- Client engagements run through https://workwithclayton.com/ (a fixed-fee audit of one workflow, then an optional build sprint).
+- Client engagements run through https://workwithclayton.com/ (workflow audits, build sprints and monthly retainers).
 
 ## Pages
 - [Home](https://claytoncamera.com/): who Clayton Camera is, the four ventures, selected work, newest writing, FAQ and contact.
 - [About](https://claytoncamera.com/about/): bio, quick facts, timeline, how he works, stack, profiles.
-- [Work](https://claytoncamera.com/work/): ventures, products and client sites, plus an archive of earlier research projects.
+- [Work](https://claytoncamera.com/work/): recent builds, ventures, products and client sites, plus an archive of earlier research projects.
 - [Writing](https://claytoncamera.com/writing/): technical write-ups on entity SEO, AI agents in production and shipping live systems solo.
 
 ## Writing
@@ -26,7 +27,8 @@ Key facts
 ## Ventures and work (separate sites)
 - Ascent Vision: https://ascentvision.org/
 - KnockFiber: https://www.knockfiber.com/
-- OrbitRoute: https://www.orbitroute.ai
+- Turflane: https://www.turflane.com/
+- OrbitRoute: https://www.orbitroute.ai/crossover
 - Practically Natty: https://practicallynatty.com
 - PeptiDex (structured peptide research reference): https://www.thepeptidex.net
 - Diogo Fitness (client site, built through Ascent Vision): https://diogofit.com/
