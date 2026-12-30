@@ -20,7 +20,7 @@ PAGES=(
   "/writing/dry-run-caught-25-fake-reply-threads/"
 )
 
-UNLISTED=(
+DELETED=(
   "/writing/building-a-search-program-for-an-online-coach/"
   "/writing/30-agents-audit-my-own-network/"
   "/writing/entity-seo-when-your-name-is-a-thing/"
@@ -54,20 +54,18 @@ for p in "${PAGES[@]}"; do
   [ -f "$f" ] && ok "page exists on disk: ${p}" || fail "sitemap lists ${p} but ${f} does not exist"
 done
 
-for p in "${UNLISTED[@]}"; do
+for p in "${DELETED[@]}"; do
   grep -q "<loc>${DOMAIN}${p}</loc>" sitemap.xml 2>/dev/null \
-    && fail "unlisted page is still in the sitemap: ${p}" \
-    || ok "unlisted page omitted from sitemap: ${p}"
+    && fail "deleted page is still in the sitemap: ${p}" \
+    || ok "deleted page omitted from sitemap: ${p}"
   f=".${p}index.html"
-  [ -f "$f" ] && ok "unlisted URL still resolves on disk: ${p}" || fail "unlisted URL missing on disk: ${p}"
-  grep -q 'name="robots" content="noindex,follow"' "$f" \
-    && ok "noindex on ${p}" || fail "unlisted page is missing noindex: ${p}"
+  [ -f "$f" ] && fail "deleted page still exists on disk: ${p}" || ok "deleted page is gone from disk: ${p}"
 done
 
 while IFS= read -r f; do
   path="/${f#./}"; path="${path%index.html}"
   declared=0
-  for p in "${PAGES[@]}" "${UNLISTED[@]}"; do [ "$p" = "$path" ] && declared=1; done
+  for p in "${PAGES[@]}"; do [ "$p" = "$path" ] && declared=1; done
   [ "$declared" = 1 ] || fail "undeclared page on disk: ${path}"
 done < <(find . -name index.html -not -path "./.git/*")
 
@@ -223,8 +221,12 @@ for p in "${PAGES[@]}"; do
   case "$p" in /|/about/|/work/|/writing/) continue;; esac
   grep -q "href=\"${p}\"" writing/index.html && ok "writing hub links ${p}" || fail "${p} is an orphan"
 done
-for p in "${UNLISTED[@]}"; do
-  grep -q "href=\"${p}\"" index.html writing/index.html && fail "unlisted post is still linked from the hub: ${p}" || ok "unlisted post is off the hub: ${p}"
+for p in "${DELETED[@]}"; do
+  if grep -R --exclude-dir=.git --exclude=seo-scan.sh -n "$p" . >/dev/null 2>&1; then
+    fail "deleted post is still referenced: ${p}"
+  else
+    ok "deleted post has no remaining references: ${p}"
+  fi
 done
 
 echo "-- share image, llms.txt, sameAs --"
@@ -245,8 +247,8 @@ else
   for p in "${PAGES[@]}"; do
     grep -q "${DOMAIN}${p}" llms.txt && ok "llms.txt lists ${p}" || fail "llms.txt does not list ${p}"
   done
-  for p in "${UNLISTED[@]}"; do
-    grep -q "${DOMAIN}${p}" llms.txt && fail "llms.txt still lists unlisted page ${p}" || ok "llms.txt omits ${p}"
+  for p in "${DELETED[@]}"; do
+    grep -q "${DOMAIN}${p}" llms.txt && fail "llms.txt still lists deleted page ${p}" || ok "llms.txt omits ${p}"
   done
 fi
 python3 - <<'PY' || FAILED=1

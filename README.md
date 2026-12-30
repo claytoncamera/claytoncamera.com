@@ -11,7 +11,7 @@ This is the home base for the creator brand `@camera_man_clay`. Most new visitor
 - `/work/` — ventures and builds
 - `/writing/` — public notes
 
-Existing article URLs stay in place. A few older search-program / entity write-ups are unlisted and marked `noindex` so the URLs still resolve while they stay off the public hub.
+Existing article URLs stay in place. The old search-program and entity write-ups were removed; those paths now 404.
 
 ## Maintenance
 
