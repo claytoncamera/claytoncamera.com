@@ -1,51 +1,21 @@
 # claytoncamera.com
 
-The canonical **person entity** site for Clayton Camera — technical founder, Orlando FL.
+Personal site for Clayton Camera. Static HTML, served by GitHub Pages from `main` (`CNAME` → `claytoncamera.com`).
 
-Static site, GitHub Pages from `main` root (`CNAME` → `claytoncamera.com`).
-Deploy = push to `main`.
+This is the home base for the creator brand `@camera_man_clay`. Most new visitors arrive on a phone from Instagram or TikTok.
 
-## Why this domain exists
+## Pages
 
-The exact string "Clayton Camera" is an ambiguous search query: it collides with traffic and
-weather cameras in the towns of Clayton (NY / NC / CA) and with unrelated photography businesses.
-Measured non-personalized on 2026-07-24, **nothing of Clayton's ranked for his own name.**
+- `/` — mobile-first hub: who Clayton is, now, building, selected builds, watch, about, contact
+- `/about/` — short bio
+- `/work/` — ventures and builds
+- `/writing/` — public notes
 
-Beating that is entity disambiguation, not keyword SEO. An exact-match personal domain is the
-strongest available signal, so this site is the canonical home of the person entity and every
-other property points at it.
-
-## ⚠️ The entity `@id` is load-bearing
-
-This page owns:
-
-```
-https://claytoncamera.com/#person
-```
-
-That id is referenced from **four files across four repos**:
-
-| Repo | File |
-|---|---|
-| `claytoncamera/claytoncamera.com` | `index.html` (owner) |
-| `claytoncamera/loopholemaxing` | `index.html` |
-| `claytoncamera/loopholemaxing` | `clayton-camera/index.html` (redirect stub) |
-| `claytoncamera/workwithclayton` | `index.html` |
-
-**Never mint a second Person `@id`.** A split id turns one person into several unrelated mentions
-and discards every signal pointing here. If the id ever changes, change all four in one commit.
-
-Each repo runs its own `tests/seo-scan.sh` in CI. This repo guards the single Person
-definition; workwithclayton and loopholemaxing guard their references to it. Run the
-local scan before shipping a change to the entity wiring.
+Existing article URLs stay in place. A few older search-program / entity write-ups are unlisted and marked `noindex` so the URLs still resolve while they stay off the public hub.
 
 ## Maintenance
 
-- New page → add a `<url>` entry to `sitemap.xml` and to `PAGES` in `tests/seo-scan.sh`.
-- Pages: `/` (short pitch, owns the Person), `/about/` (long bio), `/work/` (every venture and
-  project with its status, archive included), `/writing/`. A status change goes on `/work/`, the
-  homepage and the `/work/` ItemList in the same commit.
-- Keep the name / role / location strings identical to those in the brain runbook
-  (`01_projects/personal-brand/NAME_SERP_RUNBOOK.md`). Consistency across citations *is* the
-  entity-merging signal; varied phrasing prevents the merge.
-- Claims on this page must stay falsifiable — same honesty rule as the rest of the network.
+- Keep the Person `@id` `https://claytoncamera.com/#person` on the homepage. Other sites reference it.
+- New public page → add it to `sitemap.xml` and `PAGES` in `tests/seo-scan.sh`.
+- Do not put partner names, pay, phone numbers, client names, or internal tool URLs on this site.
+- Run `bash tests/seo-scan.sh` before shipping.

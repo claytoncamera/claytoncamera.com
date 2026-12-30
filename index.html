@@ -4,240 +4,87 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- ================================================================
-       CLAYTONCAMERA.COM — the canonical person entity for the network.
-       Registered 2026-07-24 to own the "Clayton Camera" name query,
-       which is otherwise dominated by traffic/weather cams in the towns
-       of Clayton (NY/NC/CA) and unrelated photography businesses.
-
-       THIS PAGE OWNS THE ENTITY ID:
-         https://claytoncamera.com/#person
-       That id is referenced by loopholemaxing.com (homepage), by
-       workwithclayton.com, and by the /clayton-camera/ redirect stub.
-       Changing it means changing ALL of them in the same commit — a
-       split id turns one person into several unrelated mentions and
-       throws away every signal pointing here.
-
-       Deploy = push to main → GitHub Pages (CNAME in repo root).
-       Self-contained styling; no shared stylesheet across domains.
-       ================================================================ -->
-
-  <title>Clayton Camera — Technical Founder &amp; Systems Builder (Orlando, FL)</title>
-  <meta name="description" content="Clayton Camera is an Orlando software founder. He co-founded Ascent Vision, founded KnockFiber and OrbitRoute, and built Turflane for fiber sales teams.">
+  <title>Clayton Camera — Building companies in public</title>
+  <meta name="description" content="Clayton Camera is a Florida State finance student and founder. Follow the sales, software, and entrepreneurship lessons on Instagram and TikTok.">
   <link rel="canonical" href="https://claytoncamera.com/">
 
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Clayton Camera — Technical Founder &amp; Systems Builder">
-  <meta property="og:description" content="Clayton Camera is an Orlando software founder. He co-founded Ascent Vision, founded KnockFiber and OrbitRoute, and built Turflane for fiber sales teams.">
+  <meta property="og:title" content="Clayton Camera — Building companies in public">
+  <meta property="og:description" content="Florida State finance student and founder. Sales, software, and the lessons in between.">
   <meta property="og:url" content="https://claytoncamera.com/">
   <meta property="og:site_name" content="Clayton Camera">
   <meta property="og:image" content="https://claytoncamera.com/assets/share-1200x630.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Clayton Camera — technical founder and systems builder, Orlando, Florida">
+  <meta property="og:image:alt" content="Clayton Camera — Florida State finance student and founder">
   <meta property="profile:first_name" content="Clayton">
   <meta property="profile:last_name" content="Camera">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Clayton Camera — Technical Founder &amp; Systems Builder">
-  <meta name="twitter:description" content="Clayton Camera is an Orlando software founder. He co-founded Ascent Vision, founded KnockFiber and OrbitRoute, and built Turflane for fiber sales teams.">
+  <meta name="twitter:title" content="Clayton Camera — Building companies in public">
+  <meta name="twitter:description" content="Florida State finance student and founder. Sales, software, and the lessons in between.">
   <meta name="twitter:image" content="https://claytoncamera.com/assets/share-1200x630.jpg">
-  <meta name="theme-color" content="#08080d">
+  <meta name="theme-color" content="#0c0b0a">
   <link rel="icon" href="/assets/favicon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <script>document.documentElement.className += ' js';</script>
+  <script src="/assets/nav.js" defer></script>
 
-  <!-- ── Canonical entity graph ───────────────────────────────────────
-       disambiguatingDescription exists because the exact string
-       "Clayton Camera" collides with webcam/traffic-camera results for
-       three towns named Clayton. It tells search engines which one
-       this is. Do not soften it. -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://claytoncamera.com/#website",
-      "url": "https://claytoncamera.com/",
-      "name": "Clayton Camera",
-      "inLanguage": "en-US",
-      "publisher": {
-        "@id": "https://claytoncamera.com/#person"
-      }
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://claytoncamera.com/#webpage",
-      "url": "https://claytoncamera.com/",
-      "name": "Clayton Camera \u2014 Technical Founder & Systems Builder",
-      "isPartOf": {
-        "@id": "https://claytoncamera.com/#website"
-      },
-      "mainEntity": {
-        "@id": "https://claytoncamera.com/#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://claytoncamera.com/#person",
-      "name": "Clayton Camera",
-      "givenName": "Clayton",
-      "familyName": "Camera",
-      "jobTitle": "Technical Founder & Systems Builder",
-      "description": "Orlando software engineer and technical founder. Co-founder of Ascent Vision, founder of KnockFiber and OrbitRoute, builder of Turflane and CTO & Managing Partner at Practically Natty.",
-      "disambiguatingDescription": "Clayton Camera is a person \u2014 a technical founder and software engineer based in Orlando, Florida. Not to be confused with traffic or weather cameras in the towns of Clayton, New York; Clayton, North Carolina; or Clayton, California, nor with photography businesses of a similar name.",
-      "url": "https://claytoncamera.com/",
-      "mainEntityOfPage": "https://claytoncamera.com/",
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://claytoncamera.com/assets/clayton-camera.jpg",
-        "caption": "Clayton Camera, technical founder and software engineer, Orlando, Florida"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Orlando",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "knowsAbout": [
-        "Artificial intelligence systems",
-        "Autonomous software agents",
-        "Full-stack web development",
-        "E-commerce and WooCommerce engineering",
-        "Fiber sales and field operations",
-        "Customer relationship management software",
-        "Orbital compute modeling",
-        "Data infrastructure and PostgreSQL",
-        "Technical SEO and programmatic web architecture"
-      ],
-      "knowsLanguage": "en",
-      "worksFor": { "@id": "https://practicallynatty.com/#organization" },
-      "sameAs": [
-        "https://www.linkedin.com/in/claytoncamera",
-        "https://github.com/claytoncamera",
-        "https://dev.to/claytoncamera",
-        "https://www.instagram.com/clayton_camera/",
-        "https://workwithclayton.com/"
-      ],
-      "affiliation": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Florida State University",
-          "url": "https://www.fsu.edu/",
-          "sameAs": "https://en.wikipedia.org/wiki/Florida_State_University"
-        },
-        {
-          "@id": "https://ascentvision.org/#organization"
-        },
-        {
-          "@id": "https://www.knockfiber.com/#organization"
-        },
-        {
-          "@id": "https://www.orbitroute.ai/#organization"
-        }
-      ]
-    },
-    {
-      "_comment": "founder is Organization-domain in schema.org (domainIncludes: Organization only), so it CANNOT live on the Person node \u2014 putting it there asserts the inverse, that OrbitRoute founded Clayton Camera. These @ids are the exact ones the sibling sites publish, so the org\u2194person loop closes instead of minting duplicate anonymous companies. If a sibling ever changes its #organization id, change it here in the same commit.",
-      "@type": "Organization",
-      "@id": "https://www.orbitroute.ai/#organization",
-      "name": "OrbitRoute",
-      "description": "Compares terrestrial cloud and modeled orbital compute. Orbital execution is simulated.",
-      "url": "https://www.orbitroute.ai",
-      "founder": {
-        "@id": "https://claytoncamera.com/#person"
-      }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.knockfiber.com/#organization",
-      "name": "KnockFiber",
-      "url": "https://www.knockfiber.com/",
-      "legalName": "KnockFiber LLC",
-      "description": "KnockFiber LLC is an independent recruiting company for door-to-door fiber sales reps, crews and agencies, with English and Spanish application paths.",
-      "founder": {
-        "@id": "https://claytoncamera.com/#person"
-      }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://loopholemaxing.com/#organization",
-      "name": "Loopholemaxing",
-      "url": "https://loopholemaxing.com/",
-      "founder": {
-        "@id": "https://claytoncamera.com/#person"
-      }
-    },
-    {
-      "_comment": "Practically Natty publishes this same @id from a mu-plugin on the storefront, with employee -> #person. NOT founder \u2014 Clayton is CTO & Managing Partner there, not the sole founder, and the markup must not claim otherwise.",
-      "@type": "Organization",
-      "@id": "https://practicallynatty.com/#organization",
-      "name": "Practically Natty",
-      "url": "https://practicallynatty.com/",
-      "employee": {
-        "@id": "https://claytoncamera.com/#person"
-      }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://ascentvision.org/#organization",
-      "name": "Ascent Vision",
-      "description": "A nationwide fiber sales company based in Florida. Its technology team also builds websites, software and AI systems.",
-      "url": "https://ascentvision.org/",
-      "founder": {
-        "@id": "https://claytoncamera.com/#person"
-      }
-    }
-  ]
-}
-  </script>
-
-  <!-- Answers the literal name query, for classic SERP features and AI
-       answer engines alike. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "Who is Clayton Camera?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Clayton Camera is a technical founder and software engineer in Orlando, Florida. He co-founded Ascent Vision with Grayson Sorrentino. They run fiber sales teams nationwide. He founded KnockFiber, an independent fiber sales recruiting company, and OrbitRoute, a compute routing platform. He is CTO and Managing Partner at Practically Natty."
-        }
+        "@type": "WebSite",
+        "@id": "https://claytoncamera.com/#website",
+        "url": "https://claytoncamera.com/",
+        "name": "Clayton Camera",
+        "inLanguage": "en-US",
+        "publisher": { "@id": "https://claytoncamera.com/#person" }
       },
       {
-        "@type": "Question",
-        "name": "What does Clayton Camera build?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Clayton built Turflane, a CRM for door-to-door fiber sales, and helped build a private call management tool for a medical device team. His other work includes recruiting software, e-commerce operations and OrbitRoute, which compares cloud costs with simulated orbital compute."
-        }
+        "@type": "ProfilePage",
+        "@id": "https://claytoncamera.com/#webpage",
+        "url": "https://claytoncamera.com/",
+        "name": "Clayton Camera",
+        "isPartOf": { "@id": "https://claytoncamera.com/#website" },
+        "mainEntity": { "@id": "https://claytoncamera.com/#person" }
       },
       {
-        "@type": "Question",
-        "name": "Is Clayton Camera available for client work?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Work With Clayton offers a 48-hour workflow audit and fixed-price build sprints. Clients with a clear scope can request a sprint directly. The audit fee applies to a sprint signed within 14 days."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Where is Clayton Camera based?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Orlando, Florida, United States. He works remotely with clients and operates on Eastern time."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is this the same as the Clayton traffic cameras?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Searching the exact phrase “Clayton Camera” also returns live traffic and weather cameras for the towns of Clayton in New York, North Carolina and California, plus unrelated photography businesses. This site is about Clayton Camera the person — a software founder, not a webcam."
-        }
+        "@type": "Person",
+        "@id": "https://claytoncamera.com/#person",
+        "name": "Clayton Camera",
+        "givenName": "Clayton",
+        "familyName": "Camera",
+        "jobTitle": "Founder",
+        "description": "Florida State finance student and founder. He builds sales teams, software, and ecommerce companies, and shares the work on Instagram and TikTok.",
+        "url": "https://claytoncamera.com/",
+        "mainEntityOfPage": "https://claytoncamera.com/",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://claytoncamera.com/assets/clayton-camera.jpg",
+          "caption": "Clayton Camera"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Orlando",
+          "addressRegion": "FL",
+          "addressCountry": "US"
+        },
+        "knowsLanguage": "en",
+        "sameAs": [
+          "https://www.linkedin.com/in/claytoncamera",
+          "https://github.com/claytoncamera",
+          "https://www.instagram.com/camera_man_clay/",
+          "https://www.tiktok.com/@camera_man_clay",
+          "https://workwithclayton.com/"
+        ],
+        "affiliation": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Florida State University",
+            "url": "https://www.fsu.edu/"
+          }
+        ]
       }
     ]
   }
@@ -245,463 +92,189 @@
 
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/clayton-camera.jpg" as="image">
   <link rel="stylesheet" href="/assets/fonts.css">
-
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    /* Metric-matched local fallbacks: until Inter / Space Grotesk arrive,
-       text is set in Arial scaled to the same box, so the font swap does
-       not reflow the page. Where Arial is absent the stack falls through
-       to system-ui exactly as before. */
-    @font-face { font-family: 'Inter Fallback'; src: local('Arial'); size-adjust: 107.1%; ascent-override: 90.4%; descent-override: 22.5%; line-gap-override: 0%; }
-    @font-face { font-family: 'Space Grotesk Fallback'; src: local('Arial'); size-adjust: 106%; ascent-override: 92.8%; descent-override: 27.5%; line-gap-override: 0%; }
-
-    :root {
-      color-scheme: dark;
-      --font-body: 'Inter', 'Inter Fallback', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-display: 'Space Grotesk', 'Space Grotesk Fallback', var(--font-body);
-      --bg-primary: #08080d;
-      --bg-card: #101017;
-      --bg-card-2: #14141d;
-      --border: #20202b;
-      --border-light: #2c2c3a;
-      --text-primary: #f4f4f8;
-      --text-secondary: #a1a1b3;
-      --text-muted: #8a8a9e;
-      --brand-1: #6366f1;
-      --brand-3: #22d3ee;
-      --green: #34d399;
-      --grad-brand: linear-gradient(120deg, #818cf8 0%, #38bdf8 50%, #22d3ee 100%);
-      --header-h: 62px;
-    }
-
-    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 14px); -webkit-font-smoothing: antialiased; }
-    body { font-family: var(--font-body); background: var(--bg-primary); color: var(--text-primary); line-height: 1.65; overflow-wrap: break-word; }
-    a { color: var(--brand-3); }
-    h1, h2, h3 { text-wrap: balance; }
-    p, li { text-wrap: pretty; }
-
-    /* Keyboard wayfinding: skip link + one branded focus ring */
-    .skip-link { position: absolute; left: 16px; top: -120px; z-index: 100; background: var(--grad-brand); color: #07070c; font-weight: 700; padding: 10px 16px; border-radius: 10px; text-decoration: none; }
-    .skip-link:focus { top: 10px; }
-    main:focus { outline: none; }
-    :focus-visible { outline: 2px solid var(--brand-3); outline-offset: 3px; }
-
-    .bg-grid {
-      position: fixed; inset: 0; z-index: -2;
-      background-image: radial-gradient(circle, rgba(99,102,241,0.045) 1px, transparent 1px);
-      background-size: 46px 46px;
-      mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 40%, transparent 100%);
-      -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 40%, transparent 100%);
-    }
-
-    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
-
-    .top-header {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(8,8,13,0.82); backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-    }
-    .top-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 62px; }
-    .logo { display: inline-flex; align-items: center; min-height: 44px; margin-right: auto; white-space: nowrap; font-family: var(--font-display); font-weight: 700; font-size: 1.02rem; color: var(--text-primary); text-decoration: none; letter-spacing: -0.01em; }
-    .nav-links { display: flex; gap: 22px; list-style: none; align-items: center; }
-    .nav-links a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 150ms ease; }
-    .nav-links a:hover { color: var(--text-primary); }
-    .nav-links a[aria-current] { color: var(--text-primary); box-shadow: inset 0 -2px 0 var(--brand-3); }
-    .nav-links .nav-cta { background: var(--grad-brand); color: #07070c !important; min-height: 38px; padding: 0 14px; border-radius: 9px; font-weight: 700 !important; }
-    .nav-links .nav-cta:hover { filter: brightness(1.08); }
-
-    /* Mobile menu toggle — shown at 620px and below once the script has run */
-    .nav-toggle { display: none; flex-shrink: 0; align-items: center; justify-content: center; width: 44px; height: 44px; background: none; border: 1px solid var(--border-light); border-radius: 10px; color: var(--text-primary); cursor: pointer; }
-    .nav-toggle:hover { border-color: var(--brand-1); }
-    .nav-toggle-bars, .nav-toggle-bars::before, .nav-toggle-bars::after { display: block; width: 18px; height: 2px; border-radius: 2px; background: currentColor; transition: transform 150ms ease, background-color 150ms ease; }
-    .nav-toggle-bars { position: relative; }
-    .nav-toggle-bars::before, .nav-toggle-bars::after { content: ''; position: absolute; left: 0; }
-    .nav-toggle-bars::before { top: -6px; }
-    .nav-toggle-bars::after { top: 6px; }
-    .nav-toggle[aria-expanded="true"] .nav-toggle-bars { background-color: transparent; }
-    .nav-toggle[aria-expanded="true"] .nav-toggle-bars::before { transform: translateY(6px) rotate(45deg); }
-    .nav-toggle[aria-expanded="true"] .nav-toggle-bars::after { transform: translateY(-6px) rotate(-45deg); }
-
-    .person-hero { padding: 72px 0 48px; }
-    .name-row { display: flex; align-items: center; gap: 22px; margin-bottom: 18px; flex-wrap: wrap; }
-    .portrait {
-      width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: 50% 12%;
-      border: 2px solid var(--border-light); flex-shrink: 0;
-      box-shadow: 0 0 0 5px rgba(99,102,241,0.10);
-    }
-    .eyebrow {
-      display: inline-flex; align-items: flex-start; gap: 8px;
-      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: var(--brand-3); margin-bottom: 18px;
-    }
-    .live-dot { flex-shrink: 0; margin-top: calc((1.65em - 7px) / 2); width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(52,211,153,0.18); }
-    h1 { font-family: var(--font-display); font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.06; letter-spacing: -0.03em; }
-    /* Hero measures in rem, not ch: ch is font-relative, so a ch width re-wraps
-       the hero when the web font swaps in (45.5rem = the old 68ch in Inter). */
-    .role { font-size: clamp(1.05rem, 2.4vw, 1.3rem); color: var(--text-secondary); font-weight: 500; margin-bottom: 26px; max-width: 45.5rem; }
-    .role strong { color: var(--text-primary); font-weight: 600; }
-    .lede { font-size: 1.06rem; color: var(--text-secondary); max-width: 45.5rem; margin-bottom: 18px; }
-    .lede strong { color: var(--text-primary); font-weight: 600; }
-
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .cta-row a { min-height: 48px; text-align: center; }
-    .btn-hire { background: var(--grad-brand); color: #07070c; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 10px; font-size: 0.95rem; }
-    .btn-hire:hover { filter: brightness(1.08); }
-    .btn-ghost { border: 1px solid var(--border-light); color: var(--text-primary); text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 10px; font-size: 0.95rem; }
-    .btn-ghost:hover { border-color: var(--brand-1); }
-
-    .profiles { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
-    .profiles a {
-      display: inline-flex; align-items: center; gap: 7px; min-height: 44px;
-      background: var(--bg-card); border: 1px solid var(--border);
-      color: var(--text-secondary); text-decoration: none;
-      padding: 8px 14px; border-radius: 999px; font-size: 0.86rem; font-weight: 500;
-      transition: border-color 150ms ease, color 150ms ease;
-    }
-    .profiles a:hover { border-color: var(--brand-1); color: var(--text-primary); }
-
-
-    section.block { padding: 44px 0; border-top: 1px solid var(--border); }
-    .section-label { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brand-3); margin-bottom: 10px; }
-    h2 { font-family: var(--font-display); font-size: clamp(1.5rem, 3.4vw, 2rem); letter-spacing: -0.02em; margin-bottom: 16px; line-height: 1.2; }
-    h3 { font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 6px; letter-spacing: -0.01em; }
-    p + p { margin-top: 14px; }
-    .block p { color: var(--text-secondary); max-width: 70ch; }
-    .block p strong { color: var(--text-primary); font-weight: 600; }
-    .block .section-label { color: var(--brand-3); }
-
-    .ventures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; margin-top: 26px; }
-    .ventures > .venture:last-child:nth-child(odd) { grid-column: 1 / -1; }
-    .venture { position: relative; background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; transition: border-color 200ms ease, transform 200ms ease; }
-    .venture:hover { border-color: var(--border-light); transform: translateY(-2px); }
-    /* The title link stretches over the whole card, so the card is the tap target. */
-    .venture h3 a { display: inline-block; padding: 3px 0; color: var(--text-primary); text-decoration: none; }
-    .venture h3 a::before { content: ''; position: absolute; inset: 0; border-radius: 14px; }
-    .venture h3 a[target="_blank"]::after { content: '\2197'; content: '\2197' / ''; margin-left: 6px; font-size: 0.8em; color: var(--text-muted); }
-    .venture h3 a:hover { color: var(--brand-3); }
-    .venture p a { position: relative; z-index: 1; }
-    .venture:has(a:focus-visible) { border-color: var(--brand-3); }
-    @supports not selector(:has(*)) { .venture:focus-within { border-color: var(--brand-3); } }
-    .venture .meta { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-muted); font-weight: 600; margin-bottom: 10px; }
-    .venture p { font-size: 0.95rem; color: var(--text-secondary); margin: 0; }
-
-    /* FAQ: the whole closed card is the tap target; wrapped questions hang clear of the +/– */
-    .faq { margin-top: 26px; }
-    .faq details { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 10px; transition: border-color 150ms ease; }
-    .faq details[open] { border-color: var(--border-light); }
-    .faq summary { cursor: pointer; font-weight: 600; font-family: var(--font-display); font-size: 1rem; list-style: none; padding: 16px 20px 16px calc(20px + 1.1em); text-indent: -1.1em; border-radius: 11px; transition: color 150ms ease; }
-    .faq details[open] summary { padding-bottom: 10px; }
-    .faq summary:hover { color: var(--brand-3); }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::before { content: '+ '; display: inline-block; width: 1.1em; text-indent: 0; color: var(--brand-3); font-weight: 700; }
-    .faq details[open] summary::before { content: '– '; }
-    .faq details p { margin: 0; padding: 0 20px 18px; font-size: 1rem; }
-
-    .contact { margin-top: 34px; padding: 22px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; }
-    .contact h3 { font-size: 1.15rem; margin-bottom: 8px; }
-    .contact .cta-row { margin-top: 18px; }
-
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-    .tag { background: var(--bg-card-2); border: 1px solid var(--border); color: var(--text-secondary); padding: 6px 12px; border-radius: 8px; font-size: 0.83rem; font-weight: 500; }
-
-    .site-footer { border-top: 1px solid var(--border); padding: 30px 24px 46px; text-align: center; color: var(--text-muted); font-size: 0.88rem; }
-    .site-footer a { color: var(--text-secondary); text-decoration: none; }
-    .site-footer a:hover { color: var(--text-primary); }
-    .site-footer .fl-i { white-space: nowrap; }
-    .site-footer .fl-i a { display: inline-block; padding: 12px 2px; }
-    .site-footer .fl-i:first-child { display: inline-block; padding: 12px 0; }
-    .footer-tagline { margin-top: 8px; font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.04em; }
-    .site-footer .to-top { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; color: var(--text-secondary); font-size: 0.85rem; }
-    .site-footer .to-top:hover { color: var(--text-primary); }
-
-    @media (max-width: 620px) {
-      :root { --header-h: 56px; }
-      .wrap { padding: 0 20px; }
-      .top-header .wrap { position: relative; height: 56px; }
-      .logo { font-size: 0.98rem; }
-      .nav-links { gap: 10px; }
-      .nav-links a { font-size: 0.875rem; }
-      .nav-links .nav-cta { padding: 0 11px; font-size: 0.84rem; }
-      .nav-links li.hide-sm { display: none; }
-      /* Mobile menu: the header row keeps the logo + CTA, everything else
-         opens as a panel under it. Without JS the header behaves as before. */
-      .js .nav-toggle { display: inline-flex; }
-      .js .nav-links li:not(:last-child) { display: none; }
-      .js .top-header.menu-open .nav-links { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 6px 20px 18px; background: var(--bg-primary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,0.5); }
-      .js .top-header.menu-open .nav-links li { display: block; }
-      .js .top-header.menu-open .nav-links li:not(:last-child) { border-bottom: 1px solid var(--border); }
-      .js .top-header.menu-open .nav-links a { display: flex; min-height: 50px; font-size: 1rem; color: var(--text-primary); }
-      .js .top-header.menu-open .nav-links a[aria-current] { box-shadow: inset 3px 0 0 var(--brand-3); padding-left: 12px; }
-      .js .top-header.menu-open .nav-links .nav-cta { justify-content: center; min-height: 48px; margin-top: 14px; font-size: 0.95rem; border-radius: 10px; }
-      .person-hero { padding: 48px 0 34px; }
-      .eyebrow, .section-label { font-size: 0.8125rem; }
-      .eyebrow { letter-spacing: 0.06em; }
-      .venture .meta { font-size: 0.8125rem; letter-spacing: 0.04em; }
-      .venture p { font-size: 1rem; }
-      .cta-row { flex-direction: column; align-items: stretch; }
-      .footer-tagline { font-size: 0.8125rem; }
-    }
-    @media (max-width: 380px) {
-      .wrap { padding: 0 16px; }
-      .top-header .wrap { gap: 10px; }
-      .logo { font-size: 0.92rem; }
-      .nav-links { gap: 8px; }
-      .nav-links .nav-cta { padding: 0 10px; }
-      .js .top-header.menu-open .nav-links { padding-left: 16px; padding-right: 16px; }
-    }
-    /* Below 351px the row cannot fit: two rows, and the header scrolls away
-       instead of taking a fifth of the screen. */
-    @media (max-width: 350px) {
-      :root { --header-h: 0px; }
-      .top-header { position: static; }
-      .top-header .wrap { height: auto; min-height: 56px; flex-wrap: wrap; justify-content: center; column-gap: 12px; padding-block: 4px; }
-      .js .nav-toggle { order: 1; }
-      .js .top-header nav { order: 2; flex-basis: 100%; }
-      .js .nav-links li:last-child { flex: 1; }
-      .js .nav-links .nav-cta { display: flex; justify-content: center; }
-    }
-    /* Windows High Contrast / forced colours repaints backgrounds to Canvas,
-       which would erase the CSS-drawn menu bars; paint them in ButtonText. */
-    @media (forced-colors: active) {
-      .nav-toggle-bars, .nav-toggle-bars::before, .nav-toggle-bars::after { forced-color-adjust: none; background: ButtonText; }
-      .nav-toggle[aria-expanded="true"] .nav-toggle-bars { background: transparent; }
-      /* box-shadow is dropped in forced colours, so mark the current page with an underline */
-      .nav-links a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .venture, .venture:hover { transition: none; transform: none; }
-      .nav-toggle-bars, .nav-toggle-bars::before, .nav-toggle-bars::after { transition: none; }
-    }
-
-  </style>
+  <link rel="stylesheet" href="/assets/article.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
 
   <header class="top-header">
-    <div class="wrap">
+    <div class="wrap wide">
       <a class="logo" href="/">Clayton Camera</a>
       <nav id="primary-nav" aria-label="Primary"><ul class="nav-links">
-        <li><a href="/work/">Work</a></li>
+        <li><a href="/#now">Now</a></li>
+        <li class="hide-sm"><a href="/#building">Building</a></li>
         <li class="hide-sm"><a href="/about/">About</a></li>
-        <li class="hide-sm"><a href="/writing/">Writing</a></li>
-        <li><a class="nav-cta" href="https://workwithclayton.com/">Work With Clayton</a></li>
+        <li class="hide-sm"><a href="/work/">Work</a></li>
+        <li><a class="nav-cta" href="https://workwithclayton.com/">Work with me</a></li>
       </ul></nav>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
     </div>
   </header>
 
-  <main class="wrap" id="main" tabindex="-1">
-
-    <section class="person-hero">
-      <p class="eyebrow"><span class="live-dot"></span> Orlando, Florida · Open for client work</p>
-      <div class="name-row">
-        <img class="portrait" src="assets/clayton-camera.jpg"
-             width="96" height="96"
-             alt="Clayton Camera, technical founder and software engineer based in Orlando, Florida">
-        <h1>Clayton Camera</h1>
-      </div>
-      <p class="role"><strong>Technical founder and software engineer.</strong> I run fiber sales teams and build the software that takes a sale from the first knock to installation.</p>
-
-      <p class="lede">I’m based in <strong>Orlando, Florida</strong>. I co-founded <strong>Ascent Vision</strong>, founded <strong>KnockFiber</strong> and <strong>OrbitRoute</strong>, and serve as CTO &amp; managing partner at <strong>Practically Natty</strong>. My latest builds include <a href="/work/#turflane">Turflane</a>, a field sales CRM, and a <a href="/work/#call-management">call management tool</a> for a medical device team.</p>
-
-      <div class="cta-row">
-        <a class="btn-hire" href="https://workwithclayton.com/">Work with Clayton <span aria-hidden="true">→</span></a>
-        <a class="btn-ghost" href="/about/">About Clayton <span aria-hidden="true">→</span></a>
-      </div>
-
-      <div class="profiles">
-        <a href="https://www.linkedin.com/in/claytoncamera" rel="me noopener" target="_blank">LinkedIn</a>
-        <a href="https://github.com/claytoncamera" rel="me noopener" target="_blank">GitHub</a>
-        <a href="https://dev.to/claytoncamera" rel="me noopener" target="_blank">dev.to</a>
-        <a href="https://www.instagram.com/clayton_camera/" rel="me noopener" target="_blank">Instagram</a>
-        <a href="https://loopholemaxing.com/" rel="me noopener" target="_blank">Loopholemaxing</a>
+  <main class="wrap wide" id="main" tabindex="-1">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="portrait-frame">
+          <img src="/assets/clayton-camera.jpg" width="402" height="600" alt="Clayton Camera" fetchpriority="high">
+        </div>
+        <div>
+          <p class="kicker"><span class="live-dot"></span> Orlando · Building in public</p>
+          <h1>Clayton Camera</h1>
+          <p class="handle">@camera_man_clay</p>
+          <p class="one-liner">Florida State finance student and founder. I sell, I build, and I share what actually happens.</p>
+          <p class="hero-copy">Stick around for sales and hustle lessons, behind-the-scenes from the companies, and the money and entrepreneurship takeaways I wish someone had posted sooner.</p>
+          <div class="cta-stack">
+            <a class="btn btn-ig" href="https://www.instagram.com/camera_man_clay/" rel="me noopener" target="_blank">Follow on Instagram</a>
+            <a class="btn btn-tt" href="https://www.tiktok.com/@camera_man_clay" rel="me noopener" target="_blank">Follow on TikTok</a>
+            <a class="btn btn-work" href="https://workwithclayton.com/">Work with me</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/claytoncamera" rel="me noopener" target="_blank">LinkedIn</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="block" id="ventures">
-      <p class="section-label">Ventures</p>
-      <h2>What Clayton Camera is building</h2>
+    <section class="block reveal" id="now">
+      <p class="section-label">Now</p>
+      <h2>What I’m in this season</h2>
+      <p class="section-copy">December 2026. School, sales, and software, all at once.</p>
+      <ul class="now-list">
+        <li><span class="now-num">01</span><span><strong>On the doors and with the teams.</strong> Door-to-door fiber sales, and the work of running sales teams.</span></li>
+        <li><span class="now-num">02</span><span><strong>Shipping field software.</strong> Turflane, the CRM I built so a rep can work the next door from a phone.</span></li>
+        <li><span class="now-num">03</span><span><strong>OrbitRoute.</strong> A public tool for comparing cloud cost with modeled orbital compute.</span></li>
+        <li><span class="now-num">04</span><span><strong>Florida State.</strong> Finance student, building the companies in public instead of waiting for a perfect start.</span></li>
+      </ul>
+    </section>
 
-      <div class="ventures">
-        <div class="venture">
-          <div class="meta">Co-founder &amp; Managing Member · Live</div>
+    <section class="block reveal" id="building">
+      <p class="section-label">What I’m building</p>
+      <h2>The work, in short</h2>
+      <p class="section-copy">Outcomes only. If you want the longer list, it’s on the <a href="/work/">work page</a>.</p>
+      <div class="cards">
+        <article class="card">
+          <p class="meta">Sales</p>
           <h3><a href="https://ascentvision.org/" target="_blank" rel="noopener">Ascent Vision</a></h3>
-          <p>Grayson Sorrentino and I run a nationwide door-to-door fiber sales company. We train field teams and track orders through installation. Our <a href="https://ascentvision.org/technology/">technology team</a> also builds websites, software and AI systems.</p>
-        </div>
-        <div class="venture">
-          <div class="meta">Founder · Live</div>
-          <h3><a href="https://www.knockfiber.com/" target="_blank" rel="noopener">KnockFiber</a></h3>
-          <p>Independent recruiting for door-to-door fiber sales. Reps, crews, blitz teams and agencies apply in English or Spanish and are connected with partner sales organizations; placement, territory and acceptance depend on the partner and role.</p>
-        </div>
-        <div class="venture">
-          <div class="meta">Founder · Live</div>
-          <h3><a href="https://www.orbitroute.ai" target="_blank" rel="noopener">OrbitRoute</a></h3>
-          <p>OrbitRoute uses live satellite positions to compare terrestrial cloud costs with modeled orbital compute. Orbital execution is simulated. The <a href="https://www.orbitroute.ai/crossover">cost comparison</a> shows what would have to change for orbit to win.</p>
-        </div>
-        <div class="venture">
-          <div class="meta">CTO &amp; Managing Partner · Live</div>
-          <h3><a href="https://practicallynatty.com" target="_blank" rel="noopener">Practically Natty</a></h3>
-          <p>A peptide e-commerce operation on WooCommerce, run on a custom operations plugin: rewards, tiered promotions and bundles, inventory and cost tracking, and a self-service affiliate hub.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" id="selected-work">
-      <p class="section-label">Selected work · December 2026</p>
-      <h2>Software and websites I’ve built</h2>
-
-      <div class="ventures">
-        <div class="venture">
-          <div class="meta">Field sales CRM · Live</div>
+          <p>Nationwide door-to-door fiber sales. Teams on the doors, orders followed through installation.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Software</p>
           <h3><a href="/work/#turflane">Turflane</a></h3>
-          <p>Reps can see the next door on a phone, record a visit offline and schedule a return. Managers can see which orders reached installation and which fell through.</p>
+          <p>A field CRM: next door, visit notes, returns, and which sales actually made it to install.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Software</p>
+          <h3><a href="https://www.orbitroute.ai" target="_blank" rel="noopener">OrbitRoute</a></h3>
+          <p>Compare terrestrial cloud cost with modeled orbital compute. Orbital execution is simulated.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Venture</p>
+          <h3><a href="https://www.knockfiber.com/" target="_blank" rel="noopener">KnockFiber</a></h3>
+          <p>A company I founded in fiber sales.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Ecommerce</p>
+          <h3>Stores and tools</h3>
+          <p>Ecommerce operations, including <a href="https://practicallynatty.com" target="_blank" rel="noopener">Practically Natty</a> and the <a href="https://www.thepeptidex.net" target="_blank" rel="noopener">PeptiDex</a> reference.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block reveal" id="builds">
+      <p class="section-label">Selected builds</p>
+      <h2>Things you can open</h2>
+      <div class="build-feature">
+        <figure>
+          <img src="/assets/turflane-today.jpg" width="780" height="1688" alt="Turflane mobile view showing the next door on a sample route." loading="lazy" decoding="async">
+          <figcaption>Turflane · demo view</figcaption>
+        </figure>
+        <div>
+          <h3><a href="https://www.turflane.com/">Turflane</a></h3>
+          <p>A rep at a door needs the next stop. A manager needs to know which orders became installations. Turflane keeps both on the same record, even when the phone is offline.</p>
         </div>
-        <div class="venture">
-          <div class="meta">Medical devices · Private build</div>
-          <h3><a href="/work/#call-management">Call management</a></h3>
-          <p>I helped turn Salesforce records into a daily call list. Callers see the next step, record the outcome and flag unresolved cases for a supervisor.</p>
-        </div>
-        <div class="venture">
-          <div class="meta">Website delivery · Live</div>
-          <h3><a href="https://diogofit.com/" target="_blank" rel="noopener">Diogo Fitness</a></h3>
-          <p>Diogo Fitness (Diogo Fit) is one-to-one online fitness coaching from Diogo Camera, based in South Florida, for clients anywhere in the world. Its website was delivered through Ascent Vision, with a page for every state and the biggest metros, such as <a href="https://diogofit.com/online-coaching/florida/miami-metro/" target="_blank" rel="noopener">online fitness coaching in South Florida</a>.</p>
-        </div>
-        <div class="venture">
-          <div class="meta">Founder · Live</div>
-          <h3><a href="https://www.thepeptidex.net" target="_blank" rel="noopener">PeptiDex</a></h3>
-          <p>A structured peptide and compound reference: searchable profiles, research categories, side-by-side comparisons, linked scientific references and a reconstitution calculator.</p>
-        </div>
-        <div class="venture">
-          <div class="meta">Interactive website concept · Public demo</div>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <p class="meta">Public tool</p>
+          <h3><a href="https://www.orbitroute.ai" target="_blank" rel="noopener">OrbitRoute</a></h3>
+          <p>Live satellite positions, a cost comparison, and a clear line between modeled capacity and what you can actually buy.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Private build</p>
+          <h3>Call management</h3>
+          <p>A daily call list from existing records: next step, outcome, and a supervisor flag when a case is stuck.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Public demo</p>
           <h3><a href="https://raiden.biz/" target="_blank" rel="noopener">RAIDEN</a></h3>
-          <p>An artist-site concept with a playable browser DJ booth, generative storm visuals, and music, press and booking layouts. It demonstrates interactive web design; artist content and commercial rollout remain in development.</p>
-        </div>
+          <p>An artist-site concept with a playable browser DJ booth and generative visuals.</p>
+        </article>
       </div>
-
       <div class="cta-row">
-        <a class="btn-ghost" href="/work/">All work, including the archive <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="/work/">See all work</a>
       </div>
     </section>
 
-    <!-- Internal linking to /writing/: the three newest posts. Posts reached
-         only from the sitemap are orphans; /writing/ lists all of them.
-         tools/new-post.py adds a card here and keeps the newest three. -->
-    <section class="block" id="writing">
-      <p class="section-label">Writing</p>
-      <h2>Notes from shipping live systems</h2>
-      <p>Write-ups on what actually broke, what the fix was, and the numbers as they are rather than as they'd read best.</p>
-
-      <div class="ventures">
-        <div class="venture">
-          <div class="meta">24 Oct 2026 · Technical SEO</div>
-          <h3><a href="/writing/building-a-search-program-for-an-online-coach/">Building a search program for an online coach from public data</a></h3>
-          <p>An online coach has no storefront, so there is no address to put on a map and no neighborhood to be "near." I helped build the site and search program for Diogo Fitness, an online fitness coach in…</p>
-        </div>
-        <div class="venture">
-          <div class="meta">28 Jul 2026 · Engineering practice</div>
-          <h3><a href="/writing/four-times-my-verification-lied/">Four times my own verification lied to me in five days</a></h3>
-          <p>Everything I shipped in the last five days was verified before I called it done. Four of those verifications were wrong, in the way that is hardest to catch: the check reports success in exactly the dimension…</p>
-        </div>
-        <div class="venture">
-          <div class="meta">28 Jul 2026 · AI agents in production</div>
-          <h3><a href="/writing/30-agents-audit-my-own-network/">I pointed 30 agents at my own websites and told them to prove each other wrong</a></h3>
-          <p>I own six domains. Across three working sessions I wired five of them into a single person entity: one @id, defined once, referenced by every property, so that search engines resolve one person instead…</p>
-        </div>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn-ghost" href="/writing/">All writing <span aria-hidden="true">→</span></a>
+    <section class="block reveal" id="watch">
+      <p class="section-label">Watch</p>
+      <h2>The feed is the rest of the story</h2>
+      <p class="section-copy">No login wall and no embeds. Open Instagram or TikTok for the latest videos.</p>
+      <div class="watch-grid">
+        <a class="watch-card" href="https://www.instagram.com/camera_man_clay/" target="_blank" rel="noopener">
+          <p class="platform">Instagram · @camera_man_clay</p>
+          <h3>Sales and hustle lessons</h3>
+          <p>What the doors, the teams, and the follow-up actually teach.</p>
+        </a>
+        <a class="watch-card" href="https://www.tiktok.com/@camera_man_clay" target="_blank" rel="noopener">
+          <p class="platform">TikTok · @camera_man_clay</p>
+          <h3>Behind the scenes</h3>
+          <p>Building companies while still in school, without the polished recap.</p>
+        </a>
+        <a class="watch-card" href="https://www.instagram.com/camera_man_clay/" target="_blank" rel="noopener">
+          <p class="platform">Instagram · @camera_man_clay</p>
+          <h3>Money and entrepreneurship</h3>
+          <p>Takeaways from sales, software, and running real work in public.</p>
+        </a>
+        <a class="watch-card" href="https://www.tiktok.com/@camera_man_clay" target="_blank" rel="noopener">
+          <p class="platform">TikTok · @camera_man_clay</p>
+          <h3>Short versions of the work</h3>
+          <p>The clips. Then come back here for the builds and the longer notes.</p>
+        </a>
       </div>
     </section>
 
-    <section class="block" id="faq">
-      <p class="section-label">Common questions</p>
-      <h2>About Clayton Camera</h2>
-
-      <div class="faq">
-        <details open>
-          <summary>Who is Clayton Camera?</summary>
-          <p>Clayton Camera is a technical founder and software engineer in Orlando, Florida. He co-founded Ascent Vision with Grayson Sorrentino. They run fiber sales teams nationwide. He founded KnockFiber, an independent fiber sales recruiting company, and OrbitRoute, a compute routing platform. He is CTO and Managing Partner at Practically Natty.</p>
-        </details>
-        <details>
-          <summary>What does Clayton Camera build?</summary>
-          <p>Clayton built Turflane, a CRM for door-to-door fiber sales, and helped build a private call management tool for a medical device team. His other work includes recruiting software, e-commerce operations and OrbitRoute, which compares cloud costs with simulated orbital compute.</p>
-        </details>
-        <details>
-          <summary>Is Clayton Camera available for client work?</summary>
-          <p>Yes. <a href="https://workwithclayton.com/">Work With Clayton</a> offers a 48-hour workflow audit and fixed-price build sprints. Clients with a clear scope can request a sprint directly. The audit fee applies to a sprint signed within 14 days.</p>
-        </details>
-        <details>
-          <summary>Where is Clayton Camera based?</summary>
-          <p>Orlando, Florida, United States. He works remotely with clients and operates on Eastern time.</p>
-        </details>
-        <details>
-          <summary>Is this the same as the Clayton traffic cameras?</summary>
-          <p>No. Searching the exact phrase “Clayton Camera” also returns live traffic and weather cameras for the towns of Clayton in New York, North Carolina and California, plus unrelated photography businesses. This site is about Clayton Camera the person — a software founder, not a webcam.</p>
-        </details>
-      </div>
-
-      <div class="contact" id="contact">
-        <h3>Get in touch</h3>
-        <p>For client work, start at <a href="https://workwithclayton.com/" target="_blank" rel="noopener">workwithclayton.com</a>. For recruiting partnerships, visit <a href="https://www.knockfiber.com/" target="_blank" rel="noopener">KnockFiber</a>. For technical relationships and anything else, connect on <a href="https://www.linkedin.com/in/claytoncamera" target="_blank" rel="noopener">LinkedIn</a>.</p>
-        <div class="cta-row">
-          <a class="btn-hire" href="https://workwithclayton.com/">Start a conversation <span aria-hidden="true">→</span></a>
-        </div>
+    <section class="block reveal" id="story">
+      <p class="section-label">About</p>
+      <h2>A short version</h2>
+      <div class="story">
+        <p>I’m Clayton. I study finance at Florida State and I’m building companies while I do it. A lot of that started in door-to-door sales: showing up, hearing no, and learning how a team actually moves.</p>
+        <p>Then I started writing the software those teams needed, and running ecommerce on the side. This site is the home base. The daily version lives on Instagram and TikTok.</p>
+        <p><a href="/about/">Read the longer about page</a> · <a href="/writing/">Notes from shipping</a></p>
       </div>
     </section>
 
+    <section class="block reveal" id="contact">
+      <p class="section-label">Contact</p>
+      <h2>Work with me, or just follow along</h2>
+      <div class="contact-panel">
+        <p>Client work goes through <a href="https://workwithclayton.com/">workwithclayton.com</a>. For everything else, LinkedIn is the cleanest inbox. If you found me from a video, start with Instagram or TikTok.</p>
+        <div class="cta-stack">
+          <a class="btn btn-work" href="https://workwithclayton.com/">Work with me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/claytoncamera" rel="me noopener" target="_blank">LinkedIn</a>
+          <a class="btn btn-ig" href="https://www.instagram.com/camera_man_clay/" rel="me noopener" target="_blank">Instagram</a>
+          <a class="btn btn-tt" href="https://www.tiktok.com/@camera_man_clay" rel="me noopener" target="_blank">TikTok</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="fl"><span class="fl-i">Clayton Camera — Orlando, FL — 2026 &nbsp;|&nbsp;</span> <span class="fl-i"><a href="/work/">Work</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="/about/">About</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="/writing/">Writing</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="https://loopholemaxing.com/" target="_blank" rel="noopener">Loopholemaxing</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="https://workwithclayton.com/" target="_blank" rel="noopener">Work With Clayton</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="https://github.com/claytoncamera" target="_blank" rel="noopener">GitHub</a></span></div>
-    <div class="footer-tagline">Research. Analyze. Execute.</div>
+    <div class="fl"><span class="fl-i">Clayton Camera — 2026 &nbsp;|&nbsp;</span> <span class="fl-i"><a href="/about/">About</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="/work/">Work</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="/writing/">Writing</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="https://www.instagram.com/camera_man_clay/" target="_blank" rel="noopener">Instagram</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="https://www.tiktok.com/@camera_man_clay" target="_blank" rel="noopener">TikTok</a> &nbsp;|&nbsp;</span> <span class="fl-i"><a href="https://workwithclayton.com/" target="_blank" rel="noopener">Work with me</a></span></div>
+    <p class="footer-tagline">Sales, software, and building in public.</p>
     <a class="to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
 
-  <script>
-    /* Mobile menu (620px and below). Same code as /assets/nav.js on the /writing/ pages — change both. */
-    (function () {
-      var header = document.querySelector('.top-header');
-      var btn = header && header.querySelector('.nav-toggle');
-      var nav = document.getElementById('primary-nav');
-      if (!btn || !nav) return;
-
-      function setOpen(open) {
-        header.classList.toggle('menu-open', open);
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      }
-      function isOpen() { return header.classList.contains('menu-open'); }
-
-      btn.addEventListener('click', function (e) {
-        var open = !isOpen();
-        setOpen(open);
-        // Opened from the keyboard (detail 0): move focus into the panel.
-        if (open && e.detail === 0) { var first = nav.querySelector('a'); if (first) first.focus(); }
-      });
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && isOpen()) { setOpen(false); btn.focus(); }
-      });
-      document.addEventListener('click', function (e) {
-        if (isOpen() && !header.contains(e.target)) setOpen(false);
-      });
-      header.addEventListener('focusout', function (e) {
-        if (isOpen() && e.relatedTarget && !header.contains(e.relatedTarget)) setOpen(false);
-      });
-      var wide = window.matchMedia('(min-width: 621px)');
-      var onWide = function (e) { if (e.matches) setOpen(false); };
-      if (wide.addEventListener) wide.addEventListener('change', onWide);
-      else if (wide.addListener) wide.addListener(onWide);
-    })();
-  </script>
-
-  <!-- Analytics HUB. NOTE: "claytoncamera" must be added to EXPECTED_SITES
-       in the analytics-hub service or the Network Coverage board will
-       report this site as unexpected rather than tracked. -->
   <script async src="https://analytics-hub-production-9e6b.up.railway.app/track.js?v=20260616a" data-site="claytoncamera"></script>
 </body>
 </html>
