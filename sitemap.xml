@@ -1,52 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  claytoncamera.com sitemap
-  Personal entity site + the /writing/ byline surface.
-  Add a <url> entry per new page — tests/seo-scan.sh fails if a public
-  page is missing here, or if a page listed here does not exist on disk.
--->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://claytoncamera.com/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://claytoncamera.com/about/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://claytoncamera.com/work/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://claytoncamera.com/writing/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://claytoncamera.com/writing/dry-run-caught-25-fake-reply-threads/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://claytoncamera.com/writing/entity-seo-when-your-name-is-a-thing/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://claytoncamera.com/writing/30-agents-audit-my-own-network/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://claytoncamera.com/writing/four-times-my-verification-lied/</loc>
@@ -55,8 +31,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://claytoncamera.com/writing/building-a-search-program-for-an-online-coach/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <loc>https://claytoncamera.com/writing/dry-run-caught-25-fake-reply-threads/</loc>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
