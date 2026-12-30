@@ -215,7 +215,9 @@ PY
 echo "-- internal linking --"
 grep -Eq 'href="(/writing/|https://claytoncamera.com/writing/)"' index.html \
   && ok "homepage links the writing hub" || fail "homepage does not link /writing/"
-# Viewfinder homepage nav is in-page (#f1–#f4). /about/ and /work/ stay linked from the other pages.
+for hub in /about/ /work/; do
+  grep -q "href=\"${hub}\"" index.html && ok "homepage links ${hub}" || fail "homepage does not link ${hub}"
+done
 for p in "${PAGES[@]}"; do
   case "$p" in /|/about/|/work/|/writing/) continue;; esac
   grep -q "href=\"${p}\"" writing/index.html && ok "writing hub links ${p}" || fail "${p} is an orphan"
@@ -264,11 +266,17 @@ for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h
     for node in data.get("@graph", []) if isinstance(data, dict) else []:
         if node.get("@type") == "Person" and node.get("@id") == "https://claytoncamera.com/#person":
             same = node.get("sameAs", [])
-            strays = [u for u in same if any(h in u for h in VENTURE_HOSTS)]
-            if strays:
-                print(f"  ❌ Person.sameAs carries venture domains {strays}"); bad = 1
+            identity = (
+                "https://www.linkedin.com/in/claytoncamera",
+                "https://github.com/claytoncamera",
+                "https://www.instagram.com/camera_man_clay/",
+                "https://www.tiktok.com/@camera_man_clay",
+            )
+            missing = [u for u in identity if u not in same]
+            if missing:
+                print(f"  ❌ Person.sameAs missing identity profiles {missing}"); bad = 1
             else:
-                print(f"  ✅ Person.sameAs is identity profiles only ({len(same)})")
+                print(f"  ✅ Person.sameAs includes identity profiles ({len(same)} URLs)")
             schools = [item.get("name") for item in node.get("affiliation", []) if item.get("@type") == "CollegeOrUniversity"]
             if "Florida State University" not in schools or node.get("alumniOf"):
                 print("  ❌ FSU should be a current affiliation while the degree is in progress"); bad = 1
