@@ -1,17 +1,18 @@
 # Clayton Camera
 
-> Clayton Camera is a Florida State finance student and founder based in Orlando, Florida. He does door-to-door fiber sales, runs sales teams, builds software, and runs ecommerce. He shares sales, hustle, and entrepreneurship lessons as @camera_man_clay.
+> Clayton Camera is a founder and Florida State finance student in Orlando, FL. He builds and runs sales teams, the field software they work from, ecommerce operations, and orbital-compute tools.
 
 Key facts
-- Florida State University finance student, building companies in public.
-- Door-to-door fiber sales and sales-team work, including Ascent Vision.
-- Built Turflane, a field sales CRM, and OrbitRoute, a tool that compares cloud cost with modeled orbital compute.
-- Founder of KnockFiber.
-- Ecommerce work includes Practically Natty and PeptiDex.
+- Founder. Florida State, Finance; B.S. Finance, in progress.
+- Based in Orlando, FL.
+- Builds and runs sales teams, including recruiting, training, and leading the people who knock the doors.
+- Builds field software the teams work from, including Turflane, a field CRM for next door, visit notes, returns, and installs, even offline.
+- Ecommerce operations for a live store, and PeptiDex, a structured reference with searchable profiles and linked sources.
+- Orbital-compute tools: OrbitRoute compares terrestrial cloud cost with modeled orbital compute. Orbital execution is simulated.
 - Client work: https://workwithclayton.com/
 
 ## Pages
-- [Home](https://claytoncamera.com/): who Clayton is, what he is building now, selected builds, and where to follow.
+- [Home](https://claytoncamera.com/): what Clayton Camera builds and runs.
 - [About](https://claytoncamera.com/about/): short bio and current focus.
 - [Work](https://claytoncamera.com/work/): ventures, products, and archived projects.
 - [Writing](https://claytoncamera.com/writing/): notes from shipping software.
@@ -21,12 +22,20 @@ Key facts
 - [The dry run that caught 25 fabricated reply threads](https://claytoncamera.com/writing/dry-run-caught-25-fake-reply-threads/)
 
 ## Ventures and work
-- Ascent Vision: https://ascentvision.org/
-- KnockFiber: https://www.knockfiber.com/
-- Turflane: https://www.turflane.com/
-- OrbitRoute: https://www.orbitroute.ai/
-- Practically Natty: https://practicallynatty.com
-- PeptiDex: https://www.thepeptidex.net
+- Ascent Vision (Sales · Co-founder): https://ascentvision.org/
+- KnockFiber (Venture · Founder): https://www.knockfiber.com/
+- Turflane (Field software · Built it): https://www.turflane.com/
+- OrbitRoute (Software · Building): https://www.orbitroute.ai/
+- Practically Natty (Ecommerce · Operations): https://practicallynatty.com/
+- PeptiDex (Reference · Building): https://www.thepeptidex.net/
+- RAIDEN (Public demo · Building): https://raiden.biz/
+- Call management (Private build · Building): private, no public link
+
+## Archive, still online
+- BTC Intelligence Brain: Paused
+- Universal Analyst Engine: Archived
+- PersonalVault: Archived
+- ULTRON: Prototype
 
 ## Profiles
 - Instagram: https://www.instagram.com/camera_man_clay/
